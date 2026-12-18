@@ -24,25 +24,25 @@
       "allowedHosts": ["vidfast.pro"]
     },
     {
-      "id": "cinejoy.pk",
+      "id": "embed.vidrift.net",
       "name": "Fast",
       "badge": "Reliable",
       "enabled": true,
       "priority": 3,
-      "movieUrl": "https://cinejoy.pk/watch/movie/{id}",
-      "tvUrl": "https://cinejoy.pk/watch/tv/{id}/{season}/{episode}",
-      "allowedHosts": ["cinejoy.pk"]
+      "movieUrl": "https://embed.vidrift.net/embed/movie/{id}",
+      "tvUrl": "https://embed.vidrift.net/embed/tv/{id}/{season}/{episode}",
+      "allowedHosts": ["embed.vidrift.net"]
     },
 
     {
-      "id": "movisu.app",
+      "id": "cinesrc.st",
       "name": "Fast 2",
       "badge": "Backup",
       "enabled": true,
       "priority": 4,
-      "movieUrl": "https://movisu.app/watch.html?movie={id}",
-      "tvUrl": "https://movisu.app/watch.html?tv={id}&s={season}&e={episode",
-      "allowedHosts": ["movisu.app"]
+      "movieUrl": "https://cinesrc.st/embed/movie/{id}",
+      "tvUrl": "https://cinesrc.st/embed/tv/{id}/{season}/{episode}",
+      "allowedHosts": ["cinesrc.st"]
     }
   ]
 }
