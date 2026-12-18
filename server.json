@@ -3,6 +3,16 @@
   "updatedAt": "2026-12-18",
   "servers": [
     {
+      "id": "embed.vidrift.net",
+      "name": "Fast",
+      "badge": "Best",
+      "enabled": true,
+      "priority": 1,
+      "movieUrl": "https://embed.vidrift.net/embed/movie/{id}",
+      "tvUrl": "https://embed.vidrift.net/embed/tv/{id}/{season}/{episode}",
+      "allowedHosts": ["embed.vidrift.net"]
+    },
+    {
       "id": "vidlink",
       "name": "VidLink",
       "badge": "Fast HD",
@@ -23,16 +33,7 @@
       "tvUrl": "https://vidfast.pro/tv/{id}/{season}/{episode}?autoPlay=true",
       "allowedHosts": ["vidfast.pro"]
     },
-    {
-      "id": "embed.vidrift.net",
-      "name": "Fast",
-      "badge": "Best",
-      "enabled": true,
-      "priority": 1,
-      "movieUrl": "https://embed.vidrift.net/embed/movie/{id}",
-      "tvUrl": "https://embed.vidrift.net/embed/tv/{id}/{season}/{episode}",
-      "allowedHosts": ["embed.vidrift.net"]
-    },
+    
 
     {
       "id": "cinesrc.st",
