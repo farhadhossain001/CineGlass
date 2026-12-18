@@ -12,95 +12,37 @@
       "tvUrl": "https://vidlink.pro/tv/{id}/{season}/{episode}",
       "allowedHosts": ["vidlink.pro"]
     },
-    {
-      "id": "videasy",
-      "name": "Videasy",
-      "badge": "Smooth",
-      "enabled": true,
-      "priority": 2,
-      "movieUrl": "https://player.videasy.net/movie/{id}",
-      "tvUrl": "https://player.videasy.net/tv/{id}/{season}/{episode}",
-      "allowedHosts": ["player.videasy.net", "videasy.net"]
-    },
+
     {
       "id": "vidfast",
       "name": "VidFast",
       "badge": "4K / HD",
       "enabled": true,
-      "priority": 3,
+      "priority": 2,
       "movieUrl": "https://vidfast.pro/movie/{id}?autoPlay=true",
       "tvUrl": "https://vidfast.pro/tv/{id}/{season}/{episode}?autoPlay=true",
       "allowedHosts": ["vidfast.pro"]
     },
     {
-      "id": "vidsrc_cc",
-      "name": "VidSrc CC",
+      "id": "cinejoy.pk",
+      "name": "Fast",
       "badge": "Reliable",
       "enabled": true,
-      "priority": 4,
-      "movieUrl": "https://vidsrc.cc/v2/embed/movie/{id}",
-      "tvUrl": "https://vidsrc.cc/v2/embed/tv/{id}/{season}/{episode}",
-      "allowedHosts": ["vidsrc.cc"]
+      "priority": 3,
+      "movieUrl": "https://cinejoy.pk/watch/movie/{id}",
+      "tvUrl": "https://cinejoy.pk/watch/tv/{id}/{season}/{episode}",
+      "allowedHosts": ["cinejoy.pk"]
     },
+
     {
-      "id": "vidsrc_net",
-      "name": "VidSrc",
-      "badge": "HD",
-      "enabled": true,
-      "priority": 5,
-      "movieUrl": "https://vidsrc.net/embed/movie/{id}",
-      "tvUrl": "https://vidsrc.net/embed/tv/{id}/{season}/{episode}",
-      "allowedHosts": ["vidsrc.net", "vidsrc.to", "vidsrc.me", "vidsrc.pm", "vidplay.online", "vidplay.site"]
-    },
-    {
-      "id": "111movies",
-      "name": "111Movies",
-      "badge": "Clean",
-      "enabled": true,
-      "priority": 6,
-      "movieUrl": "https://111movies.com/movie/{id}",
-      "tvUrl": "https://111movies.com/tv/{id}/{season}/{episode}",
-      "allowedHosts": ["111movies.com"]
-    },
-    {
-      "id": "embed_su",
-      "name": "Embed.su",
-      "badge": "Multi-HD",
-      "enabled": true,
-      "priority": 7,
-      "movieUrl": "https://embed.su/embed/movie/{id}",
-      "tvUrl": "https://embed.su/embed/tv/{id}/{season}/{episode}",
-      "allowedHosts": ["embed.su"]
-    },
-    {
-      "id": "autoembed",
-      "name": "AutoEmbed",
-      "badge": "Auto",
-      "enabled": true,
-      "priority": 8,
-      "movieUrl": "https://player.autoembed.cc/embed/movie/{id}",
-      "tvUrl": "https://player.autoembed.cc/embed/tv/{id}/{season}/{episode}",
-      "allowedHosts": ["player.autoembed.cc", "autoembed.cc"]
-    },
-    {
-      "id": "multiembed",
-      "name": "Multi",
-      "badge": "Multi-Src",
-      "enabled": true,
-      "priority": 9,
-      "movieUrl": "https://multiembed.mov/directstream.php?video_id={id}&tmdb=1",
-      "tvUrl": "https://multiembed.mov/directstream.php?video_id={id}&tmdb=1&s={season}&e={episode}",
-      "allowedHosts": ["multiembed.mov", "streamingnow.mov"]
-    },
-    {
-      "id": "2embed",
-      "name": "2Embed",
+      "id": "movisu.app",
+      "name": "Fast 2",
       "badge": "Backup",
       "enabled": true,
-      "priority": 10,
-      "movieUrl": "https://www.2embed.cc/embed/{id}",
-      "tvUrl": "https://www.2embed.cc/embedtv/{id}&s={season}&e={episode}",
-      "allowedHosts": ["www.2embed.cc", "2embed.cc", "2embed.skin"]
+      "priority": 4,
+      "movieUrl": "https://movisu.app/watch.html?movie={id}",
+      "tvUrl": "https://movisu.app/watch.html?tv={id}&s={season}&e={episode",
+      "allowedHosts": ["movisu.app"]
     }
   ]
 }
