@@ -54,6 +54,16 @@
       "movieUrl": "https://e.pee.st/movie/{id}",
       "tvUrl": "https://e.pee.st/tv/{id}/{season}/{episode}",
       "allowedHosts": ["e.pee.st"]
+    },
+     {
+      "id": "viduki.net",
+      "name": "Fast 4",
+      "badge": "Backup",
+      "enabled": true,
+      "priority": 6,
+      "movieUrl": "https://www.viduki.net/2/movie/{id}",
+      "tvUrl": "https://www.viduki.net/2/tv/{id}/{season}/{episode}",
+      "allowedHosts": ["viduki.net"]
     }
   ]
 }
