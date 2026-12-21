@@ -44,6 +44,16 @@
       "movieUrl": "https://cinesrc.st/embed/movie/{id}",
       "tvUrl": "https://cinesrc.st/embed/tv/{id}/{season}/{episode}",
       "allowedHosts": ["cinesrc.st"]
+    },
+     {
+      "id": "e.pee.st",
+      "name": "Fast 3",
+      "badge": "Backup",
+      "enabled": true,
+      "priority": 5,
+      "movieUrl": "https://e.pee.st/movie/{id}",
+      "tvUrl": "https://e.pee.st/tv/{id}/{season}/{episode}",
+      "allowedHosts": ["e.pee.st"]
     }
   ]
 }
